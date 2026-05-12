@@ -15,8 +15,11 @@ void main() {
     test('values are strictly ascending', () {
       const v = AntBreakpoint.values;
       for (var i = 0; i < v.length - 1; i++) {
-        expect(v[i] < v[i + 1], isTrue,
-            reason: '${v[i]} should be < ${v[i + 1]}');
+        expect(
+          v[i] < v[i + 1],
+          isTrue,
+          reason: '${v[i]} should be < ${v[i + 1]}',
+        );
       }
     });
   });

@@ -1,4 +1,11 @@
+![Frame](screenshots/contributors.png)
+
 # Responsive Breakpoints
+![Pub Version](https://img.shields.io/pub/v/responsive_breakpoints)
+![License](https://img.shields.io/github/license/AlexHCJP/responsive_breakpoints)
+![Issues](https://img.shields.io/github/issues/AlexHCJP/responsive_breakpoints)
+[![codecov](https://codecov.io/gh/AlexHCJP/responsive_breakpoints/graph/badge.svg?token=WCSONR85E7)](https://codecov.io/gh/AlexHCJP/responsive_breakpoints)
+![Stars](https://img.shields.io/github/stars/AlexHCJP/responsive_breakpoints)
 
 A Flutter package providing a flexible system for defining and resolving responsive layout breakpoints. Inspired by popular CSS frameworks (Tailwind, Bootstrap, Ant Design) and Material 3 guidelines, it allows you to adapt your UI to different screen widths with ease.
 
@@ -171,6 +178,6 @@ Resolve and compare just like the built-in enums.
 
 ---
 
-## License
+## Codecov
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+![Codecov](https://codecov.io/gh/AlexHCJP/responsive_breakpoints/graphs/sunburst.svg?token=WCSONR85E7)
