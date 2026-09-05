@@ -1,11 +1,48 @@
 ![Frame](screenshots/contributors.png)
 
 # Responsive Breakpoints
-![Pub Version](https://img.shields.io/pub/v/responsive_breakpoints)
-![License](https://img.shields.io/github/license/AlexHCJP/responsive_breakpoints)
-![Issues](https://img.shields.io/github/issues/AlexHCJP/responsive_breakpoints)
-[![codecov](https://codecov.io/gh/AlexHCJP/responsive_breakpoints/graph/badge.svg?token=WCSONR85E7)](https://codecov.io/gh/AlexHCJP/responsive_breakpoints)
-![Stars](https://img.shields.io/github/stars/AlexHCJP/responsive_breakpoints)
+
+<div align="center">
+  <a href="https://pub.dev/packages/responsive_breakpoints">
+    <img src="https://img.shields.io/pub/v/responsive_breakpoints?label=Pub&logo=dart" alt="Pub Package" />
+  </a>
+  <a href="https://pub.dev/packages/responsive_breakpoints">
+    <img src="https://img.shields.io/pub/likes/responsive_breakpoints?style=flat&logo=dart&label=Likes" alt="Pub Likes" />
+  </a>
+  <a href="https://pub.dev/packages/responsive_breakpoints/score">
+    <img src="https://img.shields.io/pub/points/responsive_breakpoints?label=Score&logo=dart" alt="Pub Score" />
+  </a>
+  <a href="https://pub.dev/packages/responsive_breakpoints">
+    <img src="https://img.shields.io/pub/dm/responsive_breakpoints?style=flat&color=blue&logo=dart&label=Downloads" alt="Pub Monthly Downloads" />
+  </a>
+  <a href="https://github.com/AlexHCJP/responsive_breakpoints">
+    <img src="https://img.shields.io/github/stars/AlexHCJP/responsive_breakpoints?style=flat&logo=github&colorB=deeppink&label=Stars" alt="Star on Github" />
+  </a>
+  <a href="https://github.com/AlexHCJP/responsive_breakpoints">
+    <img src="https://img.shields.io/github/forks/AlexHCJP/responsive_breakpoints?color=orange&label=Forks&logo=github" alt="Forks on Github" />
+  </a>
+  <a href="https://github.com/AlexHCJP/responsive_breakpoints/graphs/contributors">
+    <img src="https://img.shields.io/github/contributors/AlexHCJP/responsive_breakpoints?style=flat&logo=github&colorB=yellow&label=Contributors" alt="Contributors" />
+  </a>
+  <a href="https://github.com/AlexHCJP/responsive_breakpoints/issues">
+    <img src="https://img.shields.io/github/issues/AlexHCJP/responsive_breakpoints?label=Issues&logo=github&color=purple" alt="Issues" />
+  </a>
+  <a href="https://github.com/AlexHCJP/responsive_breakpoints/actions/workflows/checkout.yml">
+    <img src="https://github.com/AlexHCJP/responsive_breakpoints/actions/workflows/checkout.yml/badge.svg" alt="Build Status" />
+  </a>
+  <a href="https://codecov.io/gh/AlexHCJP/responsive_breakpoints">
+    <img src="https://img.shields.io/codecov/c/github/AlexHCJP/responsive_breakpoints?label=Coverage&logo=codecov" alt="Coverage" />
+  </a>
+  <a href="https://github.com/AlexHCJP/responsive_breakpoints">
+    <img src="https://img.shields.io/github/languages/code-size/AlexHCJP/responsive_breakpoints?logo=github&color=blue&label=Size" alt="Code size" />
+  </a>
+  <a href="https://github.com/AlexHCJP/responsive_breakpoints/blob/HEAD/LICENSE">
+    <img src="https://img.shields.io/github/license/AlexHCJP/responsive_breakpoints?label=License&color=red&logo=Leanpub" alt="License" />
+  </a>
+  <a href="https://pub.dev/packages/responsive_breakpoints">
+    <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS%20%7C%20Web%20%7C%20macOS%20%7C%20Windows%20%7C%20Linux-blue.svg?logo=flutter" alt="Platform" />
+  </a>
+</div>
 
 A Flutter package providing a flexible system for defining and resolving responsive layout breakpoints. Inspired by popular CSS frameworks (Tailwind, Bootstrap, Ant Design) and Material 3 guidelines, it allows you to adapt your UI to different screen widths with ease.
 
