@@ -1,3 +1,7 @@
+## 2.0.1
+
+* Repository moved to https://github.com/bangertstudio-kz/responsive_breakpoints
+
 ## 2.0.0
 
 * **BREAKING**: migrated from `package:flutter/material.dart` to `package:material_ui/material_ui.dart`. Apps must use `material_ui` too: `material_ui` and `flutter/material` have separate `Theme`/`ThemeData` types, so `ResponsiveBreakpointTheme` only fits into `material_ui`'s `ThemeData.extensions`.
